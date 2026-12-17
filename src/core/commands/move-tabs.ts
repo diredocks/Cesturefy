@@ -47,7 +47,7 @@ interface MoveTabRLSettings {
 const moveTabRight: CommandFn<MoveTabRLSettings> = async function (sender) {
   if (!sender.tab?.id) return true;
 
-  const shift = this.getSetting("shift");
+  const shift = Number(this.getSetting("shift"));
   const cycling = this.getSetting("cycling");
 
   const tabs = await chrome.tabs.query({
@@ -75,7 +75,7 @@ const moveTabRight: CommandFn<MoveTabRLSettings> = async function (sender) {
 const moveTabLeft: CommandFn<MoveTabRLSettings> = async function (sender) {
   if (!sender.tab?.id) return true;
 
-  const shift = this.getSetting("shift");
+  const shift = Number(this.getSetting("shift"));
   const cycling = this.getSetting("cycling");
 
   const tabs = await chrome.tabs.query({

@@ -19,7 +19,7 @@
 <template data-commands="MoveTabRight MoveTabLeft">
   <span data-i18n="commandSettingLabelTabShift" class="cb-setting-name"></span>
   <p data-i18n="commandSettingDescriptionTabShift" class="cb-setting-description"></p>
-  <input name="shift" class="input-field" pattern="^[1-9]\d*$" type="text">
+  <input name="shift" class="input-field" required="" step="1" min="1" type="number">
 </template>
 
 <template data-commands="SearchTextSelection SearchClipboard SearchTextSelectionInNewTab SearchClipboardInNewTab">
